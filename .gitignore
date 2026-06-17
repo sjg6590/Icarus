@@ -1,0 +1,14 @@
+/target/
+**/*.rs.bk
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Project-local runtime data (Phase 2+)
+.icarus/sessions/
+
+# Local agent overrides
+CLAUDE.local.md

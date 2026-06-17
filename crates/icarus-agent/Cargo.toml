@@ -1,0 +1,15 @@
+[package]
+name = "icarus-agent"
+description = "Agent loop, tool definitions, and checkpoints"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+icarus-ai.workspace = true
+icarus-context.workspace = true
